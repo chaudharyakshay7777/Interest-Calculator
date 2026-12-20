@@ -1,6 +1,6 @@
 # Privacy Policy for Interest Calculator
 
-**Last updated:** July 19, 2026
+**Last updated:** December 20, 2026
 
 **Arbuda Game Studio** ("we," "our," or "us") operates the **Interest Calculator** mobile application (the "App"). This Privacy Policy explains how the App handles information when you use it.
 
@@ -8,38 +8,19 @@
 
 The App is designed to calculate simple and compound interest. We do **not** collect, store, or transmit your personal information to our own servers.
 
-### Data Stored on Your Device
+### Saved history and sharing
 
-The App may save the following information locally on your device:
+Calculations run on your device without an account. If you tap Save, the app stores the date, lender and borrower names, interest and total in its local database. It also saves your language preference. We do not send these entries to advertising services. Clearing the app's storage from Android settings deletes the local records and preferences. Android backup and device transfer may restore data according to your device settings.
 
-* Calculation history
-* Saved values and preferences
-* App settings
-
-This information is stored **only on your device** and is **not shared, uploaded, or transmitted** to us or any external server.
+When you choose Share, Android lets you choose another app to receive your calculation details. That app handles the information under its own privacy policy.
 
 ## 2. Advertising
 
-The App displays advertisements using **Google AdMob**.
+Google AdMob collects and shares data for advertising, analytics and fraud prevention. This includes your IP address, which can indicate approximate location, device or account identifiers such as the advertising ID, interactions such as launches, taps and video views, and diagnostic data such as crash logs, startup time, hangs and energy use. Google encrypts this data in transit.
 
-To provide relevant ads and help prevent fraud, Google AdMob may collect certain information, including:
+## 3. Privacy choices
 
-* Advertising ID (Android Advertising ID)
-* Device information
-* App usage information necessary for ad delivery
-
-This information is collected directly by Google according to its own Privacy Policy. We do not have access to or store this information on our own servers.
-
-You can learn more about how Google processes data by visiting:
-https://policies.google.com/privacy
-
-## 3. Third-Party Services
-
-The App uses the following third-party service:
-
-* **Google AdMob** – Used to display advertisements.
-
-Except for Google AdMob, the App does not use any third-party analytics or services that collect personal information.
+The updated app uses Google's User Messaging Platform to manage advertising consent. Where available, open Ad privacy in the app to review your choices. You can also manage advertising settings on your device. See [Google's privacy policy](https://policies.google.com/privacy) and [retention policy](https://policies.google.com/technologies/retention) for information on how Google uses, retains and deletes data.
 
 ## 4. Data Security
 
